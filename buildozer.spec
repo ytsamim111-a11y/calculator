@@ -13,7 +13,7 @@ android.permissions = INTERNET
 android.api = 33
 android.minapi = 21
 android.build_tools = 34.0.0
-android.archs = arm64-v8a, armeabi-v7a
+android.archs = arm64-v8a
 
 [buildozer]
 log_level = 2
