@@ -33,6 +33,8 @@ jobs:
           pip install --upgrade cython==0.29.36 buildozer
 
       - name: Build Android Debug APK
+        env:
+          JAVA_HOME: /usr/lib/jvm/temurin-17-jdk-amd64
         run: |
           yes | buildozer android debug
 
